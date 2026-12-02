@@ -169,7 +169,7 @@
   },
   "45": {
     "nome": "LINGUIÇA DE FRANGO AURORA KG",
-    "preco": 19.99
+    "preco": 21.99
   },
   "46": {
     "nome": "CALABRESA SADIA/PERDIGAO KG",
@@ -5969,7 +5969,7 @@
   },
   "7898403782387": {
     "nome": "LEITE UHT INTEGRAL BETANIA 1L",
-    "preco": 7.5
+    "preco": 7.99
   },
   "7896085307034": {
     "nome": "LEITE VALE DOURADO DESNATADO 1L",
@@ -6213,7 +6213,7 @@
   },
   "7891522472733": {
     "nome": "MANTEIGA DA TERRA JM 500G",
-    "preco": 11
+    "preco": 11.99
   },
   "7898949346036": {
     "nome": "MANTEIGA DA TERRA JUCURUTU 200G",
@@ -6281,7 +6281,7 @@
   },
   "7896213000059": {
     "nome": "MASSA DE SEMOLA LASANHA VITARELA 500G",
-    "preco": 8.99
+    "preco": 9.9
   },
   "7896213006792": {
     "nome": "MASSA SEMOLA  ARGOLA VITARELA 400G",
@@ -10038,5 +10038,13 @@
   "7898095297916": {
     "nome": "ABS-COTTON COM ABAS SUAVE",
     "preco": 3.75
+  },
+  "7898956358015": {
+    "nome": "ALCOOL NOBRE 54,0GL 1L",
+    "preco": 9.75
+  },
+  "7891134001925": {
+    "nome": "SABONETE SENADOR PLATIUM 130G",
+    "preco": 7.75
   }
 }
