@@ -2045,7 +2045,7 @@
   },
   "7896045116126": {
     "nome": "CAFE SANTA CLARA GRANULADO 40G",
-    "preco": 5.75
+    "preco": 5.99
   },
   "7891091011913": {
     "nome": "CAFE SAO BRAZ ALMOFADA 250G",
@@ -2053,7 +2053,7 @@
   },
   "7891000307120": {
     "nome": "CAFE SOLUVEL NESCAFE ORIGINAL 40G SACHE",
-    "preco": 6.5
+    "preco": 5.99
   },
   "7896045108763": {
     "nome": "CAFE SOLUVEL SANTA CLARA EX/FOR 40G",
@@ -2929,7 +2929,7 @@
   },
   "7893000488878": {
     "nome": "COXINHA DA ASA SADIA 1KG",
-    "preco": 16.99
+    "preco": 17.99
   },
   "7891528038001": {
     "nome": "CR DENTAL SORRISO DENTES BRANCOS 180GR",
@@ -3097,7 +3097,7 @@
   },
   "7898024395232": {
     "nome": "CREME NUTELLA 140G",
-    "preco": 15.99
+    "preco": 14.99
   },
   "7891037000322": {
     "nome": "CREME PARA PETEAR SEDA CACHOS DEFENIDOS 300ML",
@@ -4177,7 +4177,7 @@
   },
   "17898366932970": {
     "nome": "FARDO FLOKAO/FORTEMILHO 20PC 400G",
-    "preco": 25.99
+    "preco": 24.99
   },
   "7813202893842": {
     "nome": "FARINHA AMARELA DE BREJINHO 1KG",
@@ -5969,7 +5969,7 @@
   },
   "7898403782387": {
     "nome": "LEITE UHT INTEGRAL BETANIA 1L",
-    "preco": 7.99
+    "preco": 6.99
   },
   "7896085307034": {
     "nome": "LEITE VALE DOURADO DESNATADO 1L",
@@ -6673,7 +6673,7 @@
   },
   "7896223709423": {
     "nome": "OLEO DE SOJA VILA VELLHA 900ML",
-    "preco": 8.75
+    "preco": 9.25
   },
   "7898247780297": {
     "nome": "OLEO DE SOJA VITALIV 900ML",
@@ -10046,5 +10046,13 @@
   "7891134001925": {
     "nome": "SABONETE SENADOR PLATIUM 130G",
     "preco": 7.75
+  },
+  "7891000416266": {
+    "nome": "NESCAFE ORIGINAL REFIL 40G",
+    "preco": 5.99
+  },
+  "7365342189435": {
+    "nome": "CASTANHA SABOREAR 20G",
+    "preco": 3
   }
 }
