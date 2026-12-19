@@ -29,7 +29,7 @@
   },
   "8": {
     "nome": "BATATA DOCE",
-    "preco": 3.99
+    "preco": 4.99
   },
   "9": {
     "nome": "BETERRABA KG",
@@ -41,7 +41,7 @@
   },
   "11": {
     "nome": "CENOURA KG",
-    "preco": 6.99
+    "preco": 7.99
   },
   "12": {
     "nome": "CHUCHU KG",
@@ -49,11 +49,11 @@
   },
   "13": {
     "nome": "CEBOLA ROXA",
-    "preco": 10.99
+    "preco": 12.99
   },
   "14": {
     "nome": "CEBOLA BRANCA KG",
-    "preco": 10.99
+    "preco": 11.99
   },
   "15": {
     "nome": "COCO SECO",
@@ -73,7 +73,7 @@
   },
   "19": {
     "nome": "LARANJA KG",
-    "preco": 2.99
+    "preco": 3.99
   },
   "20": {
     "nome": "INHAME CARA KG",
@@ -85,7 +85,7 @@
   },
   "22": {
     "nome": "MARACUJA KG",
-    "preco": 11.99
+    "preco": 14.99
   },
   "23": {
     "nome": "PIMENTAO KG",
@@ -97,7 +97,7 @@
   },
   "27": {
     "nome": "CARNE MOIDA",
-    "preco": 39.99
+    "preco": 42.99
   },
   "28": {
     "nome": "CARNE DE SOL COXAO MOLE KG",
@@ -117,7 +117,7 @@
   },
   "32": {
     "nome": "COSTELA DO PEITO",
-    "preco": 30.99
+    "preco": 31.99
   },
   "33": {
     "nome": "COSTELA CERRADA KG",
@@ -149,7 +149,7 @@
   },
   "40": {
     "nome": "LOMBO BOVINO KG",
-    "preco": 31.99
+    "preco": 32.99
   },
   "41": {
     "nome": "SALSICHA AVIVAR KG",
@@ -189,7 +189,7 @@
   },
   "50": {
     "nome": "CANJINHA DORSO MAURICEA KG",
-    "preco": 4.99
+    "preco": 5.99
   },
   "51": {
     "nome": "PEITO DE FRANGO KG",
@@ -313,7 +313,7 @@
   },
   "83": {
     "nome": "OSSO DO PATINHO KG",
-    "preco": 13.99
+    "preco": 17.99
   },
   "84": {
     "nome": "CARNE PARA GUIZADO",
@@ -353,7 +353,7 @@
   },
   "119": {
     "nome": "TOMATE KG",
-    "preco": 11
+    "preco": 11.99
   },
   "199": {
     "nome": "PEIXE SARDINHA SEM CABEÇA KG",
@@ -437,7 +437,7 @@
   },
   "78929388": {
     "nome": "REXONA ROLLON AP ACTIVE POP 30ML",
-    "preco": 6.5
+    "preco": 6.99
   },
   "78930193": {
     "nome": "BATOM UO BRANCO",
@@ -509,7 +509,7 @@
   },
   "7896002109000": {
     "nome": "51 LATA 350ML",
-    "preco": 4.5
+    "preco": 4.75
   },
   "7896002110792": {
     "nome": "51 LATAO 473ML",
@@ -629,7 +629,7 @@
   },
   "7897886900011": {
     "nome": "ACUCAR  ALEGRE  1KG",
-    "preco": 3.49
+    "preco": 3.75
   },
   "7897886900028": {
     "nome": "ACUCAR CRISTAL ALEGRE",
@@ -673,7 +673,7 @@
   },
   "7896569405737": {
     "nome": "ADOC ASSUGRIN - 100ML",
-    "preco": 5.99
+    "preco": 4.99
   },
   "7891104393104": {
     "nome": "ADOCANTE LIQUIDOADOCYL 100ML.",
@@ -1101,7 +1101,7 @@
   },
   "7896006714019": {
     "nome": "ARROZ POP PARBPILIZADO 1KG",
-    "preco": 3.99
+    "preco": 4.75
   },
   "7896015211219": {
     "nome": "ARROZ PRINCESA BRANCO 1 KG",
@@ -1117,7 +1117,7 @@
   },
   "7898208480242": {
     "nome": "ASA DE FRANGO CONGELADA KG",
-    "preco": 14.99
+    "preco": 16.99
   },
   "7893000436992": {
     "nome": "ASA DE FRANGO SADIA 1KG",
@@ -1249,7 +1249,7 @@
   },
   "7896221400605": {
     "nome": "BATATA PALHA AMARELINHA 90G",
-    "preco": 5.25
+    "preco": 5.5
   },
   "7892840820404": {
     "nome": "BATATA PALHA ELMA CHIPS TRADICIONAL 60G",
@@ -1433,15 +1433,15 @@
   },
   "7898376590286": {
     "nome": "BISC. REAL SABOR SOBERANO DOCE 200G",
-    "preco": 2.5
+    "preco": 2.75
   },
   "7898941474034": {
     "nome": "BISC.BOM JESUS SUICA 300G",
-    "preco": 6.25
+    "preco": 6.99
   },
   "7898376590064": {
     "nome": "BISC-DOCE REALITO REAL SABOR 300G",
-    "preco": 4.9
+    "preco": 4.99
   },
   "7898008913216": {
     "nome": "BISCOITO 3 DE MAIO DOCE 300G",
@@ -1741,7 +1741,7 @@
   },
   "7898258310216": {
     "nome": "BOLACHA RAINHA 250G",
-    "preco": 5.25
+    "preco": 5.99
   },
   "7898376590040": {
     "nome": "BOLACHA RAINHA DOCE 300G",
@@ -2301,7 +2301,7 @@
   },
   "7898904771613": {
     "nome": "CERVEJA DEVASSA LAGER 350ML",
-    "preco": 39
+    "preco": 41.99
   },
   "7898738660251": {
     "nome": "CERVEJA IMPERIO DUPLO MALTE 350ML",
@@ -2624,7 +2624,7 @@
     "preco": 4.99
   },
   "7898953777048": {
-    "nome": "COCADAS SORTIDAS",
+    "nome": "COCADAS SORTIDAS ALIANA 50G",
     "preco": 2
   },
   "7898910048051": {
@@ -2929,7 +2929,7 @@
   },
   "7893000488878": {
     "nome": "COXINHA DA ASA SADIA 1KG",
-    "preco": 17.99
+    "preco": 15.99
   },
   "7891528038001": {
     "nome": "CR DENTAL SORRISO DENTES BRANCOS 180GR",
@@ -2957,7 +2957,7 @@
   },
   "7891024132371": {
     "nome": "CR.DENTAL COLGATE T.PROTECAO 180G",
-    "preco": 12.5
+    "preco": 11.99
   },
   "7891528038810": {
     "nome": "CR.DENTAL TANDY MORANGO 50G",
@@ -3013,7 +3013,7 @@
   },
   "7898080640222": {
     "nome": "CREME DE LEITE ITALAC 200GR",
-    "preco": 3.75
+    "preco": 4.75
   },
   "7896051114024": {
     "nome": "CREME DE LEITE ITAMBE 200G",
@@ -3345,7 +3345,7 @@
   },
   "7896049525726": {
     "nome": "DES. CREME HERBISSIMO HIBISCO 55G",
-    "preco": 5.99
+    "preco": 6.99
   },
   "7896049528598": {
     "nome": "DES. HERBBISSIMO ANTR/ACTION 55G",
@@ -3353,7 +3353,7 @@
   },
   "7896049528529": {
     "nome": "DES.CREME HERBISSIMO LAVANDA 55G",
-    "preco": 5.99
+    "preco": 6.99
   },
   "7891150064737": {
     "nome": "DES.REXONA 89G AERO WOMAN FRUTAS VERM.",
@@ -3525,7 +3525,7 @@
   },
   "7896049528512": {
     "nome": "DESOD. HERBISSIMO TRADICIONAL 55 G",
-    "preco": 5.99
+    "preco": 6.99
   },
   "7791293032481": {
     "nome": "DESOD.AER.REXONA F INVISIBLE 150ML",
@@ -4201,7 +4201,7 @@
   },
   "7896005202074": {
     "nome": "FARINHA DE TRIGO DONA BENTA 1KG",
-    "preco": 5.75
+    "preco": 5.99
   },
   "7896090082056": {
     "nome": "FARINHA DE TRIGO FINA TRAD- 1KG",
@@ -4337,7 +4337,7 @@
   },
   "7898258740662": {
     "nome": "FEIJAO DN MARIQ- CARIOCA1KG",
-    "preco": 9.9
+    "preco": 10.5
   },
   "7898258740884": {
     "nome": "FEIJAO DN MARIQ- FAVETA 1KG",
@@ -4421,7 +4421,7 @@
   },
   "7891515563516": {
     "nome": "FILE DE PEITO SADIA1K",
-    "preco": 22.99
+    "preco": 21.99
   },
   "7896419728870": {
     "nome": "FILE PEITO FRANGO LAR 1KG",
@@ -4849,11 +4849,11 @@
   },
   "7896012880739": {
     "nome": "FRALDAS T/ MONICA SHOTINHO M",
-    "preco": 25.99
+    "preco": 24.99
   },
   "7896012880746": {
     "nome": "FRALDAS T/MONICA SHORTINHO G",
-    "preco": 25.99
+    "preco": 24.99
   },
   "7891164163709": {
     "nome": "FRANGO A PASSARINHO AURORA KG",
@@ -4865,7 +4865,7 @@
   },
   "7893000488526": {
     "nome": "FRANGO A PASSARINHO SADIA 1KG",
-    "preco": 15.5
+    "preco": 14.99
   },
   "7898286561338": {
     "nome": "FRANGO A PASSARINHO TEMP/ BOM TODO 1KG",
@@ -5105,7 +5105,7 @@
   },
   "609963251629": {
     "nome": "GOMA TAPIOCA MYLLA  1KG",
-    "preco": 6.5
+    "preco": 6.99
   },
   "7896058506105": {
     "nome": "GOMETS DORIL TUBO FRUTAS SORTIDAS C/ 8 GOMAS",
@@ -6357,7 +6357,7 @@
   },
   "7898258740693": {
     "nome": "MILHO P/ PIPOCA DN MARIQUINHA 500G",
-    "preco": 3.25
+    "preco": 3.5
   },
   "7898117962136": {
     "nome": "MILHO P/PIPOCA PREMIUM VITA FORTE 500G",
@@ -6649,7 +6649,7 @@
   },
   "7896050500255": {
     "nome": "OLEO DE PEROBA 100ML",
-    "preco": 10.5
+    "preco": 11
   },
   "7898247780006": {
     "nome": "OLEO DE SOJA ABC 900ML",
@@ -6965,7 +6965,7 @@
   },
   "7898969564168": {
     "nome": "PAPEL HIG.NEUTRO VELUD VIP 30M",
-    "preco": 19.99
+    "preco": 21.99
   },
   "7896006400516": {
     "nome": "PAPEL HIG-FLORAL NEUTRO 16 UN",
@@ -7681,7 +7681,7 @@
   },
   "7898643880300": {
     "nome": "RAPADURA EM CUBINHOS 290G",
-    "preco": 4.99
+    "preco": 5.25
   },
   "7898392900076": {
     "nome": "RAPADURA JAPECANGA 250G",
@@ -7909,7 +7909,7 @@
   },
   "7898034923050": {
     "nome": "REQUEIJAO CREMESO ZERO LACTOSE 200G",
-    "preco": 9.75
+    "preco": 9.99
   },
   "7898034920127": {
     "nome": "REQUEIJAO CREMOSO ISIS 200G",
@@ -7921,7 +7921,7 @@
   },
   "7898034920660": {
     "nome": "REQUEIJAO CREMOSO ISIS LIGHT 220G",
-    "preco": 9.25
+    "preco": 9.5
   },
   "7898217001445": {
     "nome": "REQUEIJAO CREMOSO SUPREMO 200 G",
@@ -8089,15 +8089,15 @@
   },
   "7897274416995": {
     "nome": "SABAO EM PO ABSOLUTO 400G",
-    "preco": 1.75
+    "preco": 1.99
   },
   "7897274417008": {
     "nome": "SABAO EM PO ABSOLUTO 400G LAVANDA",
-    "preco": 1.75
+    "preco": 1.99
   },
   "7897274417015": {
     "nome": "SABAO EM PO ABSOLUTO COCO 400G",
-    "preco": 1.75
+    "preco": 1.99
   },
   "7891150097551": {
     "nome": "SABAO EM PO ALA COCO 800G",
@@ -8425,7 +8425,7 @@
   },
   "7896101711012": {
     "nome": "SAL MARLIN IODADO 1KG",
-    "preco": 1.75
+    "preco": 2
   },
   "7896101711616": {
     "nome": "SAL NEVADO COMUM 1KG",
@@ -8505,19 +8505,19 @@
   },
   "7896009301063": {
     "nome": "SARDINHA COQUEIRO COM MOLHO TOMATE 125G",
-    "preco": 6.99
+    "preco": 7.75
   },
   "7896009301049": {
     "nome": "SARDINHA CORQUEIRO OLEO 125G",
-    "preco": 6.99
+    "preco": 7.75
   },
   "7891167021020": {
     "nome": "SARDINHA GOMES DA COSTA  M-TOM125G",
-    "preco": 6.99
+    "preco": 7.99
   },
   "7891167021013": {
     "nome": "SARDINHA GOMES DA COSTA OLEO 125G",
-    "preco": 6.99
+    "preco": 7.99
   },
   "7891132019717": {
     "nome": "SASON P/ MASSAS BATATAS E ARROZ/ LARANJA =",
@@ -8757,7 +8757,7 @@
   },
   "7893232199016": {
     "nome": "SODA BRANCA 350G",
-    "preco": 5.5
+    "preco": 5.75
   },
   "619205104903": {
     "nome": "SODA BRANCA P/C NOVO HORIZ- 300G",
@@ -8769,11 +8769,11 @@
   },
   "7894571377776": {
     "nome": "SODA MISTA MASSAS CAPITAL 300G",
-    "preco": 5.5
+    "preco": 5.75
   },
   "7893232199009": {
     "nome": "SODA PRETA 350G",
-    "preco": 5.5
+    "preco": 5.75
   },
   "40141634399": {
     "nome": "SODA PRETA P/C NOVO HORIZ- 300G",
@@ -8861,23 +8861,23 @@
   },
   "7898005510890": {
     "nome": "SORVETE DUETO ABACAXI/COCO 1L",
-    "preco": 12.99
+    "preco": 14.49
   },
   "7898005510784": {
     "nome": "SORVETE DUETO MORANGO/CHOCOLATE 1L",
-    "preco": 12.99
+    "preco": 14.49
   },
   "7898005510760": {
     "nome": "SORVETE DUETO NATA C/CHOCOLATE 1L",
-    "preco": 12.99
+    "preco": 14.49
   },
   "7898005510777": {
     "nome": "SORVETE DUETO NATA C/MORANGO 1L",
-    "preco": 12.99
+    "preco": 14.49
   },
   "7898005510883": {
     "nome": "SORVETE DUETO NATA/UVA 1L",
-    "preco": 12.99
+    "preco": 14.49
   },
   "7898005510340": {
     "nome": "SORVETE STERKONE STERNINHO TRUFADO 120ML",
@@ -9049,7 +9049,7 @@
   },
   "95188878787": {
     "nome": "TAMPICO SABOR UVA 1500ML",
-    "preco": 7.49
+    "preco": 8.5
   },
   "7898037543590": {
     "nome": "TAPETE XADREZ FELPUDO 40CMX60CM",
@@ -9185,11 +9185,11 @@
   },
   "7896000705945": {
     "nome": "TINTA COR&TON 1,0 PRETO AZULADO 125GS",
-    "preco": 15.99
+    "preco": 17.99
   },
   "7896000705952": {
     "nome": "TINTA COR&TON 2,0 PRETO 125GS",
-    "preco": 15.99
+    "preco": 17.99
   },
   "7896000705969": {
     "nome": "TINTA COR&TON 3,0 CAST ESCURO 125GS",
@@ -9397,7 +9397,7 @@
   },
   "7891035800214": {
     "nome": "VEJA MULTIUSO ORIGINAL 500ML",
-    "preco": 5.75
+    "preco": 6.75
   },
   "7898163820183": {
     "nome": "VELA BRANCA SAO LUCAS 140G N5",
@@ -9753,11 +9753,11 @@
   },
   "095188878572": {
     "nome": "SUCO TAMPICO CITRICO 2L",
-    "preco": 11.5
+    "preco": 11
   },
   "095188874505": {
     "nome": "TAMPICO FRUTAS CITRICAS 450ML",
-    "preco": 3.99
+    "preco": 4
   },
   "7894904605019": {
     "nome": "LASANHA FRANGO SEARA 300G",
@@ -9925,7 +9925,7 @@
   },
   "7896012880753": {
     "nome": "FRALDAS TURMA DA MONICA TAM XG",
-    "preco": 25.99
+    "preco": 24.99
   },
   "7891991010481": {
     "nome": "CERVEJA BUDWEISER 350ML",
@@ -10054,5 +10054,53 @@
   "7365342189435": {
     "nome": "CASTANHA SABOREAR 20G",
     "preco": 3
+  },
+  "7891000242483": {
+    "nome": "CALDO MAGGI 19G",
+    "preco": 1
+  },
+  "7898964734047": {
+    "nome": "AGUA MINERAL LEVE COM GAS 510ML",
+    "preco": 2.5
+  },
+  "7891150037564": {
+    "nome": "SHAMPOO SEDA CHA VERDE/CITRICOS 325ML",
+    "preco": 13.99
+  },
+  "7894094817520": {
+    "nome": "SACO PARA DINDIN 4,5/30CM 100UN",
+    "preco": 3.5
+  },
+  "7898005510791": {
+    "nome": "SORVETE DUETO PEDACINHO DO CEU 500G",
+    "preco": 14.49
+  },
+  "7891091060232": {
+    "nome": "PIPPOS REQUEIJAO 75G",
+    "preco": 4.25
+  },
+  "7891150066106": {
+    "nome": "MAIZENA 500G",
+    "preco": 10.99
+  },
+  "7 898965829001": {
+    "nome": "UVA VITORIA S/SEMENTES 500G",
+    "preco": 9.9
+  },
+  "7898677052568": {
+    "nome": "SARDINHA EM OLEO C/VERDE 84G",
+    "preco": 6.75
+  },
+  "7898677052551": {
+    "nome": "SARDINHA TOMATE C/VERDE 84G",
+    "preco": 6.75
+  },
+  "7898403780925": {
+    "nome": "CREME DE LEITE BETANIA 200G",
+    "preco": 4.25
+  },
+  "095188872501": {
+    "nome": "TAMPICO FRUTAS CITRICAS 250ML",
+    "preco": 2.75
   }
 }
