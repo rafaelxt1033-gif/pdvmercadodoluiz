@@ -4297,7 +4297,7 @@
   },
   "7896398910013": {
     "nome": "FEIJAO  CRAVIL 1KG",
-    "preco": 8.75
+    "preco": 9.99
   },
   "7896006744115": {
     "nome": "FEIJAO CARIOCA CAMIL 1KG",
@@ -4369,7 +4369,7 @@
   },
   "7898258740594": {
     "nome": "FEIJAO PRETO DN MARIQ 1KG",
-    "preco": 9.9
+    "preco": 9.99
   },
   "7896401100097": {
     "nome": "FEIJAO PRETO MAXIMO 1KG",
@@ -6001,27 +6001,27 @@
   },
   "7891242457027": {
     "nome": "LIMP PERF UAU BRIS FRESCOR 500ML",
-    "preco": 6.49
+    "preco": 6.75
   },
   "7891242811270": {
     "nome": "LIMP PERF UAU CHA BRANCO 500ML",
-    "preco": 6.49
+    "preco": 6.75
   },
   "7891242457034": {
     "nome": "LIMP PERF UAU FLOR SONH 500ML",
-    "preco": 6.49
+    "preco": 6.75
   },
   "7891242457041": {
     "nome": "LIMP PERF UAU LAV CONF 500ML",
-    "preco": 6.49
+    "preco": 6.75
   },
   "7891242457010": {
     "nome": "LIMP PERF UAU NAT HARM 500ML",
-    "preco": 6.49
+    "preco": 6.75
   },
   "7891242457058": {
     "nome": "LIMP UAU PERFUMES FLORES VERMELHAS 500ML",
-    "preco": 6.49
+    "preco": 6.75
   },
   "7898302290914": {
     "nome": "LINGUA BOVINA KG",
@@ -6609,7 +6609,7 @@
   },
   "7891000379585": {
     "nome": "NESCAU EM PO NESTLE 2.0 ACITGEN-E 200G",
-    "preco": 7.99
+    "preco": 8.25
   },
   "7898224824730": {
     "nome": "NHAC ADULTO CARNE 1KG",
@@ -6993,7 +6993,7 @@
   },
   "7896914000716": {
     "nome": "PAPEL TOALHA C/2 ROLOS  SOCIAL CLEAN",
-    "preco": 4.99
+    "preco": 6.25
   },
   "7896347503655": {
     "nome": "PAPEL TOALHA CAPRICE MULTIUSO 2RL",
@@ -10102,5 +10102,13 @@
   "095188872501": {
     "nome": "TAMPICO FRUTAS CITRICAS 250ML",
     "preco": 2.75
+  },
+  "7894904578207": {
+    "nome": "HAMBURGUER DE FRANGO TEXAS UN 56G",
+    "preco": 1.15
+  },
+  "7908228801658": {
+    "nome": "FINI TUBES IOGURTE 27G",
+    "preco": 2.5
   }
 }
