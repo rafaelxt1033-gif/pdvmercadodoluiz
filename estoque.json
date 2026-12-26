@@ -85,7 +85,7 @@
   },
   "22": {
     "nome": "MARACUJA KG",
-    "preco": 14.99
+    "preco": 17.99
   },
   "23": {
     "nome": "PIMENTAO KG",
@@ -353,7 +353,7 @@
   },
   "119": {
     "nome": "TOMATE KG",
-    "preco": 11.99
+    "preco": 15.99
   },
   "199": {
     "nome": "PEIXE SARDINHA SEM CABEÇA KG",
@@ -1117,7 +1117,7 @@
   },
   "7898208480242": {
     "nome": "ASA DE FRANGO CONGELADA KG",
-    "preco": 16.99
+    "preco": 17.99
   },
   "7893000436992": {
     "nome": "ASA DE FRANGO SADIA 1KG",
@@ -5161,7 +5161,7 @@
   },
   "7891991001342": {
     "nome": "GUARANA ANTARCTICA 2L",
-    "preco": 9.99
+    "preco": 11
   },
   "7891991000826": {
     "nome": "GUARANA ANTARCTICA LATA 350 ML",
@@ -5805,7 +5805,7 @@
   },
   "7891164027711": {
     "nome": "LEITE AURORA INTEGRAL 200 G",
-    "preco": 8.75
+    "preco": 8.99
   },
   "7898403782394": {
     "nome": "LEITE BETANIA DESNATADO 1L",
@@ -5825,7 +5825,7 @@
   },
   "7898403781298": {
     "nome": "LEITE CONDENSADO BETANIA 395 G",
-    "preco": 6.75
+    "preco": 6.99
   },
   "7896259412762": {
     "nome": "LEITE CONDENSADO CAMPONESA TP 395G",
@@ -5885,7 +5885,7 @@
   },
   "7896051130055": {
     "nome": "LEITE EM PO ITAMBE INTEGRAL 200 G",
-    "preco": 8.99
+    "preco": 9.25
   },
   "7891000395943": {
     "nome": "LEITE EM PO NINHO INTEGRAL 575G",
@@ -7545,7 +7545,7 @@
   },
   "7898920160811": {
     "nome": "QUEIJO RALADO ILA 50G",
-    "preco": 3.99
+    "preco": 4.75
   },
   "7897373157157": {
     "nome": "QUEIJO RALADO LANATA 40G",
@@ -7833,7 +7833,7 @@
   },
   "7892840800000": {
     "nome": "REFRIG PEPSI PET 2L",
-    "preco": 9.75
+    "preco": 10
   },
   "7894900681000": {
     "nome": "REFRIG SPRITE LIMAO PET 2L",
@@ -9473,7 +9473,7 @@
   },
   "7897344207089": {
     "nome": "VINHO TINTO DE MESA SUAVE GALIOTTO 750ML",
-    "preco": 18.99
+    "preco": 19.99
   },
   "7898912925404": {
     "nome": "VODKA RUSSOV 980ML",
@@ -10110,5 +10110,41 @@
   "7908228801658": {
     "nome": "FINI TUBES IOGURTE 27G",
     "preco": 2.5
+  },
+  "7622202842054": {
+    "nome": "OREO GOLDEN SABOR CHOCOLATE 90G",
+    "preco": 4.5
+  },
+  "7622300989439": {
+    "nome": "OREO MILKSHAKE MORANGO 36G",
+    "preco": 2
+  },
+  "7622210933454": {
+    "nome": "OREO MINI CHOCOLATE/BAUNILHA 36G",
+    "preco": 3.49
+  },
+  "7896213007287": {
+    "nome": "BOLINHO TRELOSO LARANJA 35G",
+    "preco": 2
+  },
+  "7897517200022": {
+    "nome": "MAIONESE FUGINI SACHE 180G",
+    "preco": 2.99
+  },
+  "7897744504917": {
+    "nome": "SABONETE COALA HOME CHA BRANCO 500ML",
+    "preco": 19.99
+  },
+  "7897744504894": {
+    "nome": "SABONETE COCLA HOME LAVANDA 500ML",
+    "preco": 19.99
+  },
+  "7897744505136": {
+    "nome": "SABONETE COALA HOME ORQUIDEA NEGAR 500ML",
+    "preco": 19.99
+  },
+  "7897744504887": {
+    "nome": "SABONETE COALA HOME BAMBU 500ML",
+    "preco": 19.99
   }
 }
