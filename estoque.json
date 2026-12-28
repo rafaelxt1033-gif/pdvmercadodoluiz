@@ -2565,7 +2565,7 @@
   },
   "7894900027044": {
     "nome": "COCA COLA 1L",
-    "preco": 7.5
+    "preco": 8
   },
   "7894900010015": {
     "nome": "COCA COLA LATA 350ML",
@@ -2577,11 +2577,11 @@
   },
   "7894900011753": {
     "nome": "COCA COLA PET 1500 ML",
-    "preco": 8.5
+    "preco": 9
   },
   "7894900027013": {
     "nome": "COCA COLA PET 2LTS",
-    "preco": 12.5
+    "preco": 12.99
   },
   "7894900701715": {
     "nome": "COCA COLA PET ZERO 1L",
@@ -4165,11 +4165,11 @@
   },
   "7894900030013": {
     "nome": "FANTA LARANJA 350ML",
-    "preco": 4
+    "preco": 4.5
   },
   "7894900050011": {
     "nome": "FANTA SABOR UVA 350ML",
-    "preco": 4
+    "preco": 4.5
   },
   "7894900150018": {
     "nome": "FANTA ZERO 350ML",
@@ -5157,7 +5157,7 @@
   },
   "7891991002561": {
     "nome": "GUARANA ANTARCTICA 1L",
-    "preco": 6.25
+    "preco": 6.5
   },
   "7891991001342": {
     "nome": "GUARANA ANTARCTICA 2L",
@@ -5165,7 +5165,7 @@
   },
   "7891991000826": {
     "nome": "GUARANA ANTARCTICA LATA 350 ML",
-    "preco": 3.5
+    "preco": 4
   },
   "7894900920017": {
     "nome": "GUARANA KUAT ZERO LATA 350ML",
@@ -7829,7 +7829,7 @@
   },
   "7892840800406": {
     "nome": "REFRIG PEPSI PET 1 L",
-    "preco": 6.25
+    "preco": 6.5
   },
   "7892840800000": {
     "nome": "REFRIG PEPSI PET 2L",
@@ -7837,7 +7837,7 @@
   },
   "7894900681000": {
     "nome": "REFRIG SPRITE LIMAO PET 2L",
-    "preco": 9.75
+    "preco": 11
   },
   "7894900910018": {
     "nome": "REFRIGERANT KUAT LATA 350 ML",
@@ -7857,11 +7857,11 @@
   },
   "7894900031515": {
     "nome": "REFRIGERANTE FANTA LARANJA 2L",
-    "preco": 9.75
+    "preco": 11
   },
   "7894900051513": {
     "nome": "REFRIGERANTE FANTA UVA 2LT",
-    "preco": 9.75
+    "preco": 11
   },
   "7894900911718": {
     "nome": "REFRIGERANTE GUARANA KUAT PET 1L",
@@ -8889,7 +8889,7 @@
   },
   "7894900681017": {
     "nome": "SPRITE LATA 350ML",
-    "preco": 4
+    "preco": 4.5
   },
   "7894904577873": {
     "nome": "STEAK DE FRANGO REZENDE 100G",
@@ -9777,11 +9777,11 @@
   },
   "0070847022015": {
     "nome": "MONSTER ENERGY 473ML",
-    "preco": 12.99
+    "preco": 13.99
   },
   "070847022305": {
     "nome": "MONSTER ZERO 473ML",
-    "preco": 12.99
+    "preco": 13.99
   },
   "7891991014762": {
     "nome": "CERVEJA BUDUEISER 330ML",
