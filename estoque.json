@@ -41,7 +41,7 @@
   },
   "11": {
     "nome": "CENOURA KG",
-    "preco": 7.99
+    "preco": 11
   },
   "12": {
     "nome": "CHUCHU KG",
@@ -85,7 +85,7 @@
   },
   "22": {
     "nome": "MARACUJA KG",
-    "preco": 17.99
+    "preco": 19.99
   },
   "23": {
     "nome": "PIMENTAO KG",
@@ -4349,11 +4349,11 @@
   },
   "7898258740532": {
     "nome": "FEIJAO MACASSAR BRANCO1KG",
-    "preco": 7.99
+    "preco": 8.99
   },
   "7898258740648": {
     "nome": "FEIJAO MACASSAR VERMELHO 1KG",
-    "preco": 7.99
+    "preco": 8.99
   },
   "7896006751113": {
     "nome": "FEIJAO PRETO CAMIL 1KG",
@@ -10146,5 +10146,13 @@
   "7897744504887": {
     "nome": "SABONETE COALA HOME BAMBU 500ML",
     "preco": 19.99
+  },
+  "7898942637551": {
+    "nome": "GEL FIXADOR TUTI FIX VERDE 245G",
+    "preco": 7.99
+  },
+  "7896626301552": {
+    "nome": "GEL FIXADOR TUTI FIX AZUL 245G",
+    "preco": 7.99
   }
 }
