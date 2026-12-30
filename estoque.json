@@ -41,7 +41,7 @@
   },
   "11": {
     "nome": "CENOURA KG",
-    "preco": 11
+    "preco": 13.99
   },
   "12": {
     "nome": "CHUCHU KG",
@@ -353,7 +353,7 @@
   },
   "119": {
     "nome": "TOMATE KG",
-    "preco": 15.99
+    "preco": 12.99
   },
   "199": {
     "nome": "PEIXE SARDINHA SEM CABEÇA KG",
@@ -10154,5 +10154,13 @@
   "7896626301552": {
     "nome": "GEL FIXADOR TUTI FIX AZUL 245G",
     "preco": 7.99
+  },
+  "7896013107934": {
+    "nome": "SAB-EVEN FLOR DE PESSEGO/MARACUJA 85",
+    "preco": 2.25
+  },
+  "7896013107927": {
+    "nome": "SAB-EVEN FLORES E BURITI 85G",
+    "preco": 2.25
   }
 }
